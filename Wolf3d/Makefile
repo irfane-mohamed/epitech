@@ -9,7 +9,7 @@ SRC_DIR	=	src
 SRC	=	$(shell find $(SRC_DIR) -name "*.c")
 OBJ	=	$(SRC:.c=.o)
 
-CC	=	epiclang
+CC	=	cc
 CFLAGS	=	-I./include -g -g3 -ggdb -W -Wall -Wextra
 LDFLAGS	=	-lcsfml-graphics -lcsfml-system -lcsfml-window -lcsfml-audio -lm
 
